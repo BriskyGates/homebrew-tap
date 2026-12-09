@@ -2,7 +2,7 @@
 
 Official Homebrew Cask repository for **[Glide for Mac](https://www.glide-ai.fun/en/)** ([中文官网](https://www.glide-ai.fun/)) — the pure native Swift 6 macOS utility (`25–50 MB` RAM, `< 0.1%` idle CPU) uniting 8-way mouse & trackpad gestures, 120Hz smooth scroll with independent wheel inversion, 21-layout window snapping & `⌥+Tab` switcher, and driverless mouse side buttons.
 
-## Install via Homebrew (v1.1.41)
+## Install via Homebrew (v1.1.44)
 
 ```bash
 brew tap briskygates/tap
@@ -14,13 +14,13 @@ brew install --cask briskygates/tap/glide
 
 ## Direct DMG Downloads (Canonical CDN)
 
-- **Apple Silicon (M1–M4) — `6.8 MB`**: [`Glide_v1.1.41_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_arm64.dmg)
-- **Universal (Intel & Apple Silicon) — `11.6 MB`**: [`Glide_v1.1.41_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_universal.dmg)
+- **Apple Silicon (M1–M4) — `6.9 MB`**: [`Glide_v1.1.44_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_arm64.dmg)
+- **Universal (Intel & Apple Silicon) — `11.8 MB`**: [`Glide_v1.1.44_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_universal.dmg)
 
 ## Upgrade / Uninstall
 
 ```bash
-# Upgrade to latest release (currently v1.1.41)
+# Upgrade to latest release (currently v1.1.44)
 brew upgrade --cask glide
 
 # Clean uninstall including local preferences
@@ -44,4 +44,4 @@ brew uninstall --zap --cask glide
 - [Glide vs MOS + Rectangle + AltTab + SensibleSideButtons Benchmark](https://www.glide-ai.fun/en/vs/mos-rectangle-alttab/)
 - [Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glide-ai.fun/en/vs/wgestures-bettertouchtool/)
 - [Glide vs Mac Mouse Fix (2026 Comparison)](https://www.glide-ai.fun/en/vs/mac-mouse-fix/)
-- [Changelog & Release Archive (42 Releases, Latest v1.1.41)](https://www.glide-ai.fun/en/changelog/) · [Privacy & Refund Policy](https://www.glide-ai.fun/en/privacy/)
+- [Changelog & Release Archive (45 Releases, Latest v1.1.44)](https://www.glide-ai.fun/en/changelog/) · [Privacy & Refund Policy](https://www.glide-ai.fun/en/privacy/)
