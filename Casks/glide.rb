@@ -1,23 +1,23 @@
 cask "glide" do
-  version "1.1.48"
+  version "1.1.50"
 
   on_arm do
-    sha256 "30ac9e489efd10beedd9f2d57f51cade3966e1c373f8cd4d313c049f99b6210e"
-    url "https://www.glide-ai.fun/downloads/Glide_v#{version}_arm64.dmg"
+    sha256 "95e4917b838eecb3265b0aa8c18577058a80c61c34b09482cd640c4e4d1dddfb"
+    url "https://www.glidemac.com/downloads/Glide_v#{version}_arm64.dmg"
   end
 
   on_intel do
-    sha256 "2137e115e968d4e8d93d005d60456382a9824802880a424167cc57f652f13152"
-    url "https://www.glide-ai.fun/downloads/Glide_v#{version}_universal.dmg"
+    sha256 "49c4a06204c11b5bda455bf7ac92e03bdcff69531a3db75756119f6ef91d039b"
+    url "https://www.glidemac.com/downloads/Glide_v#{version}_universal.dmg"
   end
 
   name "Glide"
   name "Glide 妙划"
   desc "Mouse & trackpad gestures, separate wheel inversion, smooth scroll & window snap"
-  homepage "https://www.glide-ai.fun/"
+  homepage "https://www.glidemac.com/"
 
   livecheck do
-    url "https://www.glide-ai.fun/api/release/latest.json"
+    url "https://www.glidemac.com/api/release/latest.json"
     strategy :json do |json|
       json["version"]
     end
