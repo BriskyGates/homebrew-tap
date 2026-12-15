@@ -2,7 +2,7 @@
 
 Official Homebrew Cask repository for **[Glide for Mac](https://www.glidemac.com/en/)** · **[简体中文官网](https://www.glidemac.com/)** · **[繁體中文官網](https://www.glidemac.com/zh-tw/)** · **[日本語公式サイト](https://www.glidemac.com/ja/)** — the lightweight native macOS utility (`25–50 MB` RAM, `< 0.1%` idle CPU) uniting 8-way & circle mouse + trackpad gestures, separate external wheel inversion + silky smooth scrolling (for both 60Hz & 120Hz displays), 21-layout window snapping & `⌥+Tab` per-window switcher, and wheel-click + thumb back/forward side buttons without 300MB+ OEM drivers.
 
-## Install via Homebrew (v1.1.52 · Apple Notarized)
+## Install via Homebrew (v1.1.53 · Apple Notarized)
 
 ```bash
 # Recommended one-command install (explicit tap prefix avoids official cask name collision):
@@ -16,13 +16,13 @@ brew install --cask briskygates/tap/glide-mac
 
 ## Direct DMG Downloads (Apple Security Verified · Ready to Open)
 
-- **Mac with M-Series Chip (M1–M4 / Apple Silicon) — `6.2 MB`**: [`Glide_v1.1.52_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_arm64.dmg)
-- **All-Macs Build (Intel & M1–M4 Universal) — `12.7 MB`** *(pick this if unsure)*: [`Glide_v1.1.52_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_universal.dmg)
+- **Mac with M-Series Chip (M1–M4 / Apple Silicon) — `6.2 MB`**: [`Glide_v1.1.53_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_arm64.dmg)
+- **All-Macs Build (Intel & M1–M4 Universal) — `12.7 MB`** *(pick this if unsure)*: [`Glide_v1.1.53_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_universal.dmg)
 
 ## Upgrade / Uninstall
 
 ```bash
-# Upgrade to latest release (currently v1.1.52)
+# Upgrade to latest release (currently v1.1.53)
 brew upgrade --cask briskygates/tap/glide
 # (or: brew upgrade --cask briskygates/tap/glide-mac)
 
@@ -56,5 +56,5 @@ brew uninstall --zap --cask briskygates/tap/glide
 - **Official `.glidepack` Gesture Presets**: [English](https://www.glidemac.com/en/presets/) · [简体中文](https://www.glidemac.com/presets/) · [繁體中文](https://www.glidemac.com/zh-tw/presets/) · [日本語](https://www.glidemac.com/ja/presets/)
 - **Press Kit & Reviewer Codes**: [English](https://www.glidemac.com/en/press/) · [简体中文](https://www.glidemac.com/press/) · [繁體中文](https://www.glidemac.com/zh-tw/press/) · [日本語](https://www.glidemac.com/ja/press/) · [Direct ZIP](https://www.glidemac.com/press/glide-press-kit.zip)
 - **Creator Affiliate Program**: [English](https://www.glidemac.com/en/affiliates/) · [简体中文](https://www.glidemac.com/affiliates/) · [繁體中文](https://www.glidemac.com/zh-tw/affiliates/) · [日本語](https://www.glidemac.com/ja/affiliates/)
-- **Changelog & Release Archive (53 Releases, v1.1.52)**: [English](https://www.glidemac.com/en/changelog/) · [简体中文](https://www.glidemac.com/changelog/) · [繁體中文](https://www.glidemac.com/zh-tw/changelog/) · [日本語](https://www.glidemac.com/ja/changelog/)
+- **Changelog & Release Archive (54 Releases, v1.1.53)**: [English](https://www.glidemac.com/en/changelog/) · [简体中文](https://www.glidemac.com/changelog/) · [繁體中文](https://www.glidemac.com/zh-tw/changelog/) · [日本語](https://www.glidemac.com/ja/changelog/)
 - **Privacy Policy, Terms & Refund Guarantee**: [English](https://www.glidemac.com/en/privacy/) · [简体中文](https://www.glidemac.com/privacy/) · [繁體中文](https://www.glidemac.com/zh-tw/privacy/) · [日本語](https://www.glidemac.com/ja/privacy/)
