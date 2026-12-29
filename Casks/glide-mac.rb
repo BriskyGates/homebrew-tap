@@ -2,15 +2,15 @@
 # Official homebrew-cask already reserves the `glide` token for `glidewm.org`,
 # so `glide-mac` avoids token collision for both this tap and future homebrew-cask submission.
 cask "glide-mac" do
-  version "1.1.66"
+  version "1.1.68"
 
   on_arm do
-    sha256 "7fd82eabecab0483c3e5964a36e5947a0a269ae72a4f62704a75ef5d6395a52a"
+    sha256 "fc680d0a7305dd3b01910d1ffa988aeaec26f003a4de4eb7c12f6f3d988986b8"
     url "https://www.glidemac.com/downloads/Glide_v#{version}_arm64.dmg"
   end
 
   on_intel do
-    sha256 "9fb62d672aa16440a9185aa58bc24a44b4caee22d91a54900ded1b93246c4319"
+    sha256 "19ed96c7dbe188022f30dfc6b2368c36139c2ff016ba598443273955678e4fdb"
     url "https://www.glidemac.com/downloads/Glide_v#{version}_universal.dmg"
   end
 
