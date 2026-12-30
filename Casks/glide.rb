@@ -1,13 +1,13 @@
 cask "glide" do
-  version "1.1.68"
+  version "1.1.70"
 
   on_arm do
-    sha256 "fc680d0a7305dd3b01910d1ffa988aeaec26f003a4de4eb7c12f6f3d988986b8"
+    sha256 "5ed2916c03c0e4e20119fea005dff425b6709a8b9f11aea9184175af5066b503"
     url "https://www.glidemac.com/downloads/Glide_v#{version}_arm64.dmg"
   end
 
   on_intel do
-    sha256 "19ed96c7dbe188022f30dfc6b2368c36139c2ff016ba598443273955678e4fdb"
+    sha256 "33bec7089fb263322b9ef840e62fb25e032288706c925ce09b0c614330fcd77c"
     url "https://www.glidemac.com/downloads/Glide_v#{version}_universal.dmg"
   end
 
