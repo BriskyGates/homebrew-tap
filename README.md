@@ -20,8 +20,8 @@ brew install --cask briskygates/tap/glide-mac
 
 ## Direct DMG Downloads (Apple Security Verified · Ready to Open)
 
-- **Mac with M-Series Chip (M1–M4 / Apple Silicon) — `7.1 MB`**: [`Glide_v1.1.71_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.71_arm64.dmg)
-- **All-Macs Build (Intel & M1–M4 Universal) — `14.3 MB`** *(pick this if unsure)*: [`Glide_v1.1.71_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.71_universal.dmg)
+- **Mac with M-Series Chip (M1–M4 / Apple Silicon) — `10.8 MB`**: [`Glide_v1.1.73_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.73_arm64.dmg)
+- **All-Macs Build (Intel & M1–M4 Universal) — `18.2 MB`** *(pick this if unsure)*: [`Glide_v1.1.73_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.73_universal.dmg)
 
 ## Upgrade / Uninstall
 
@@ -62,5 +62,5 @@ brew uninstall --zap --cask briskygates/tap/glide
 - **Official `.glidepack` Gesture Presets**: [English](https://www.glidemac.com/en/presets/) · [简体中文](https://www.glidemac.com/presets/) · [繁體中文](https://www.glidemac.com/zh-tw/presets/) · [日本語](https://www.glidemac.com/ja/presets/)
 - **Press Kit & Reviewer Codes**: [English](https://www.glidemac.com/en/press/) · [简体中文](https://www.glidemac.com/press/) · [繁體中文](https://www.glidemac.com/zh-tw/press/) · [日本語](https://www.glidemac.com/ja/press/) · [Direct ZIP](https://www.glidemac.com/press/glide-press-kit.zip)
 - **Creator Affiliate Program**: [English](https://www.glidemac.com/en/affiliates/) · [简体中文](https://www.glidemac.com/affiliates/) · [繁體中文](https://www.glidemac.com/zh-tw/affiliates/) · [日本語](https://www.glidemac.com/ja/affiliates/)
-- **Changelog & Release Archive (72 Releases, v1.1.71)**: [English](https://www.glidemac.com/en/changelog/) · [简体中文](https://www.glidemac.com/changelog/) · [繁體中文](https://www.glidemac.com/zh-tw/changelog/) · [日本語](https://www.glidemac.com/ja/changelog/)
+- **Changelog & Release Archive (74 Releases, v1.1.73)**: [English](https://www.glidemac.com/en/changelog/) · [简体中文](https://www.glidemac.com/changelog/) · [繁體中文](https://www.glidemac.com/zh-tw/changelog/) · [日本語](https://www.glidemac.com/ja/changelog/)
 - **Privacy Policy, Terms & Refund Guarantee**: [English](https://www.glidemac.com/en/privacy/) · [简体中文](https://www.glidemac.com/privacy/) · [繁體中文](https://www.glidemac.com/zh-tw/privacy/) · [日本語](https://www.glidemac.com/ja/privacy/)
